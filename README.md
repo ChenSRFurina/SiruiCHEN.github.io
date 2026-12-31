@@ -2,6 +2,8 @@
 
 I study Artificial Intelligence at HKUST(GZ) and work on robotic manipulation, video reasoning and generative AI agents.
 
+[schen488@connect.hkust-gz.edu.cn](mailto:schen488@connect.hkust-gz.edu.cn)
+
 [Personal homepage](https://chensrfurina.github.io/SiruiCHEN.github.io/) · [CV (PDF)](https://chensrfurina.github.io/SiruiCHEN.github.io/profile/Sirui-Chen-CV.pdf)
 
 ## Selected research

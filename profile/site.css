@@ -75,7 +75,9 @@ nav a[aria-current]:after{content:"";position:absolute;bottom:5px;left:-2%;width
 .intro p a:hover{text-decoration:underline}
 .intro strong{font-weight:610;color:var(--ink)}
 .contacts,.resources{display:flex;align-items:center;gap:27px;flex-wrap:wrap;color:var(--ink)}
-.contacts{margin-top:24px;font-weight:570;font-size:16px;letter-spacing:0}
+.contacts{margin-top:24px;font-weight:570;font-size:16px;letter-spacing:0;row-gap:4px}
+.contacts .email{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+.profile-links{display:flex;align-items:center;column-gap:inherit}
 .contacts a,.resources a,.resources button,.back{display:inline-flex;align-items:center;gap:8px;min-height:36px;white-space:nowrap}
 .ext{width:15px;height:15px;margin-left:-4px;stroke-width:2}
 .portrait{grid-column:2;grid-row:1/3;width:min(77%,272px);justify-self:center;position:relative;isolation:isolate}
@@ -139,7 +141,7 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.55 Menlo,Consolas,mo
   .print{padding:5px 5px 9px}
   .rays{top:-10%}
   .bot{width:46%;left:-28%}
-  .contacts{margin-top:16px;gap:25px}
+  .contacts{margin-top:16px;column-gap:25px}
   article,.entry{display:flex;flex-direction:column;gap:21px;align-items:stretch;padding-block:25px 30px}
   .art{width:100%;height:clamp(180px,50vw,225px);object-fit:contain}
   #roboevolve .art{background:#edece3}
@@ -175,5 +177,5 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.55 Menlo,Consolas,mo
   .wordmark{width:40px}
   #theme{width:29px;margin-left:6px}
 }
-@media(max-width:360px){.wordmark{display:none}.mast{justify-content:space-between}nav{gap:3vw}}
+@media(max-width:360px){.contacts .email{font-size:14px}.wordmark{display:none}.mast{justify-content:space-between}nav{gap:3vw}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
